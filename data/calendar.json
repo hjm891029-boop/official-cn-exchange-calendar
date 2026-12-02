@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-01T02:08:58.640Z",
+  "fetchedAt": "2026-12-02T10:55:33.646Z",
   "listSource": "https://www.sse.com.cn/disclosure/dealinstruc/closed/list/",
   "soughtYears": [
     2026,
@@ -57,9 +57,9 @@
             "10-07"
           ]
         ],
-        "sha256": "6414ab8f4316c318d816b68aefc4843a5ea87ec75d543f614e3e53aa7688f33c",
+        "sha256": "e00a9ab0d591470df4ac3c6b208a308eaab4dfeb8430f8a25752cbeb5b421a03",
         "latestNotice": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20260915_10832273.shtml",
-        "latestSha256": "4bd3149ba04a7a94b262088fa5254c605811a9d823f4c5561700e36f5d3cf0bc"
+        "latestSha256": "3d146dcb79fad25e8b9c203026647185118ab4c443d24e1cda85d12da899e68d"
       }
     }
   }
