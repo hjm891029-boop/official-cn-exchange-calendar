@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-23T19:00:17.901Z",
+  "fetchedAt": "2026-12-24T06:08:36.198Z",
   "listSource": "https://www.sse.com.cn/disclosure/dealinstruc/closed/list/",
   "soughtYears": [
     2026,
     2027
   ],
   "nextYear": 2027,
-  "nextYearPublished": false,
+  "nextYearPublished": true,
   "calendar": {
     "version": 1,
     "exchange": "SSE/SZSE",
@@ -60,6 +60,52 @@
         "sha256": "8adf4e5e2c283c886c169bc95f89b23a25c82f8e74bb94520d7e308a5723959d",
         "latestNotice": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20260915_10832273.shtml",
         "latestSha256": "86821dbdf06e1fb282c845fd75fad72b88bde1dc8c7fa3213b9828896cbebf99"
+      },
+      "2027": {
+        "year": 2027,
+        "source": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+        "title": "关于上海证券交易所2027年部分节假日休市安排的通知 | 上海证券交易所",
+        "holidayNames": [
+          "元旦",
+          "春节",
+          "清明",
+          "劳动",
+          "端午",
+          "中秋",
+          "国庆"
+        ],
+        "publishedAt": "2026-12-23",
+        "ranges": [
+          [
+            "01-01",
+            "01-03"
+          ],
+          [
+            "02-05",
+            "02-13"
+          ],
+          [
+            "04-03",
+            "04-05"
+          ],
+          [
+            "05-01",
+            "05-05"
+          ],
+          [
+            "06-09",
+            "06-09"
+          ],
+          [
+            "09-15",
+            "09-15"
+          ],
+          [
+            "10-01",
+            "10-07"
+          ]
+        ],
+        "sha256": "90ae1b77491a42aaa8054f477da772fa3a68843eff2c59b0e5b31f2de507418c"
       }
     }
   }
