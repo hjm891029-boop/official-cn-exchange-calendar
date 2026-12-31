@@ -1,66 +1,18 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-31T06:25:48.097Z",
+  "fetchedAt": "2026-12-31T19:52:27.029Z",
   "listSource": "https://www.sse.com.cn/disclosure/dealinstruc/closed/list/",
   "soughtYears": [
-    2026,
-    2027
+    2027,
+    2028
   ],
-  "nextYear": 2027,
-  "nextYearPublished": true,
+  "nextYear": 2028,
+  "nextYearPublished": false,
   "calendar": {
     "version": 1,
     "exchange": "SSE/SZSE",
     "timezone": "Asia/Shanghai",
     "years": {
-      "2026": {
-        "year": 2026,
-        "source": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
-        "title": "关于上海证券交易所2026年部分节假日休市安排的通知 | 上海证券交易所",
-        "holidayNames": [
-          "元旦",
-          "春节",
-          "清明",
-          "劳动",
-          "端午",
-          "中秋",
-          "国庆"
-        ],
-        "publishedAt": "2025-12-22",
-        "ranges": [
-          [
-            "01-01",
-            "01-03"
-          ],
-          [
-            "02-15",
-            "02-23"
-          ],
-          [
-            "04-04",
-            "04-06"
-          ],
-          [
-            "05-01",
-            "05-05"
-          ],
-          [
-            "06-19",
-            "06-21"
-          ],
-          [
-            "09-25",
-            "09-27"
-          ],
-          [
-            "10-01",
-            "10-07"
-          ]
-        ],
-        "sha256": "8adf4e5e2c283c886c169bc95f89b23a25c82f8e74bb94520d7e308a5723959d",
-        "latestNotice": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20260915_10832273.shtml",
-        "latestSha256": "86821dbdf06e1fb282c845fd75fad72b88bde1dc8c7fa3213b9828896cbebf99"
-      },
       "2027": {
         "year": 2027,
         "source": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
